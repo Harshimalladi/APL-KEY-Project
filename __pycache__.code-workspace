@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "__pycache__"
+		},
+		{
+			"path": "routes"
+		},
+		{
+			"path": "security"
+		},
+		{
+			"path": "services"
+		},
+		{
+			"path": "utils"
+		}
+	]
+}
